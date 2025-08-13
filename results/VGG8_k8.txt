@@ -1,0 +1,35 @@
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9035
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9015
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.1
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.8603
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9051
+================inference done================

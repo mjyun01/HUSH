@@ -1,0 +1,315 @@
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 9984 is 0.9837740384615384
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 15.0
+current score for data 9984 is 0.9845753205128205
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 20.0
+current score for data 9984 is 0.9846754807692307
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 10.0
+current score for data 9984 is 0.9772636217948718
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 15.0
+current score for data 9984 is 0.9847756410256411
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 20.0
+current score for data 9984 is 0.9852764423076923
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 9984 is 0.8792067307692307
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 15.0
+current score for data 9984 is 0.9826722756410257
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.9819711538461539
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 9984 is 0.9862780448717948
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 15.0
+current score for data 9984 is 0.9858774038461539
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 20.0
+current score for data 9984 is 0.9862780448717948
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 10.0
+current score for data 9984 is 0.9782652243589743
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 15.0
+current score for data 9984 is 0.9822716346153846
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 20.0
+current score for data 9984 is 0.9821714743589743
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 9984 is 0.862479967948718
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 15.0
+current score for data 9984 is 0.9753605769230769
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.9738581730769231
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 32
+ADC precision 10.0
+current score for data 9984 is 0.10106169871794872
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 32
+ADC precision 15.0
+current score for data 9984 is 0.1024639423076923
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 32
+ADC precision 20.0
+current score for data 9984 is 0.10346554487179487
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 128
+ADC precision 10.0
+current score for data 9984 is 0.1031650641025641
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 128
+ADC precision 15.0
+current score for data 9984 is 0.1031650641025641
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 128
+ADC precision 20.0
+current score for data 9984 is 0.1031650641025641
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 10.0
+current score for data 9984 is 0.11358173076923077
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 15.0
+current score for data 9984 is 0.11358173076923077
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.11358173076923077
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 9984 is 0.9529246794871795
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 15.0
+current score for data 9984 is 0.9524238782051282
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 20.0
+current score for data 9984 is 0.9517227564102564
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 10.0
+current score for data 9984 is 0.827323717948718
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 15.0
+current score for data 9984 is 0.8347355769230769
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 20.0
+current score for data 9984 is 0.840645032051282
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 9984 is 0.487880608974359
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 15.0
+current score for data 9984 is 0.62890625
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.6342147435897436
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 9984 is 0.9118589743589743
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 15.0
+current score for data 9984 is 0.9190705128205128
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 20.0
+current score for data 9984 is 0.9193709935897436
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 10.0
+current score for data 9984 is 0.8850160256410257
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 15.0
+current score for data 9984 is 0.9084535256410257
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 20.0
+current score for data 9984 is 0.9092548076923077
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 9984 is 0.7741386217948718
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 15.0
+current score for data 9984 is 0.9074519230769231
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.9086538461538461
+================inference done================

@@ -1,0 +1,35 @@
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.9765625
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.8856169871794872
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.11358173076923077
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.24529246794871795
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 20.0
+current score for data 9984 is 0.9053485576923077
+================inference done================

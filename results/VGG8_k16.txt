@@ -1,0 +1,771 @@
+================cell information================
+mode is err
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9019
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.8864
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.905
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9048
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9045
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.7949
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8884
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8148
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8656
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.891
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.895
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9062
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9049
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8922
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8913
+path./model_weight/VGG_PCRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8961
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8953
+path./model_weight/VGG_FeFET_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9056
+path./model_weight/VGG_FeFET_4b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9063
+path./model_weight/VGG_4b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9054
+path./model_weight/VGG_ReRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9044
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.4919
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.4965
+path./model_weight/VGG_PCRAM_2b.pt
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9019
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9017
+path./model_weight/VGG_FeFET_2b.pt
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8015
+path./model_weight/VGG_4b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.7991
+path./model_weight/VGG_FeFET_4b.pt
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9026
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9029
+path./model_weight/VGG_ReRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8731
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.7953
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9029
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8955
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8953
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9045
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8051
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8747
+path./model_weight/VGG_4b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9024
+path./model_weight/VGG_ReRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8953
+path./model_weight/VGG_FeFET_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8051
+path./model_weight/VGG_PCRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8767
+path./model_weight/VGG_FeFET_4b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.895
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.7959
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9036
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8703
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9071
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8987
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8945
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9044
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.2773
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8967
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.5484
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8586
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.864
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8962
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.3319
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.5844
+path./model_weight/VGG_4b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type I2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9013
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.4972
+path./model_weight/VGG_4b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.4841
+path./model_weight/VGG_FeFET_4b.pt
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.9024
+path./model_weight/VGG_FeFET_2b.pt
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.2983
+path./model_weight/VGG_PCRAM_2b.pt
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.2885
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8065
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.3248
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8628
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8615
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.9039
+path./model_weight/VGG_2b_UF.pt
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.3251
+path./model_weight/VGG_PCRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8977
+path./model_weight/VGG_FeFET_2b.pt
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.862
+path./model_weight/VGG_ReRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8662
+path./model_weight/VGG_ReRAM_2b.pt
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.895
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.5395
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8672
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8987
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.6743
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8987
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8918
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8897
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.7959
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.9024
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.9014
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.8896
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8838
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.903
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8733
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8947
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.9011
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8988
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8991
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8846
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8993
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.9044
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.8914
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 256
+ADC precision 10.0
+current score for data 10000 is 0.8954
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.904
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 64
+ADC precision 10.0
+current score for data 10000 is 0.906
+path/home/mjyun/Neuro/Inference_pytorch/log/VGG8.pth
+================inference done================

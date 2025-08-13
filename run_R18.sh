@@ -1,0 +1,22 @@
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell I2 --sub 512 --ADC 15 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F2 --sub 512 --ADC 15 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F2 --sub 512 --ADC 20 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F4 --sub 512 --ADC 15 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F4 --sub 512 --ADC 20 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell M3 --sub 512 --ADC 15 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell M3 --sub 512 --ADC 20 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell P2 --sub 512 --ADC 15 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell P2 --sub 512 --ADC 20 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell R2 --sub 512 --ADC 15 --mode err
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell R2 --sub 512 --ADC 20 --mode err
+
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F2 --sub 512 --ADC 15 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F2 --sub 512 --ADC 20 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F4 --sub 512 --ADC 15 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell F4 --sub 512 --ADC 20 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell M3 --sub 512 --ADC 15 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell M3 --sub 512 --ADC 20 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell P2 --sub 512 --ADC 15 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell P2 --sub 512 --ADC 20 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell R2 --sub 512 --ADC 15 --mode cor
+CUDA_VISIBLE_DEVICES=0,1,2,3 python Res18_cifar100_cor.py --cell R2 --sub 512 --ADC 20 --mode cor

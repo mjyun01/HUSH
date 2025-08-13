@@ -1,0 +1,651 @@
+================cell information================
+mode is err
+cell type I2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.904
+================inference done================
+================cell information================
+mode is err
+cell type I2
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.9049
+================inference done================
+================cell information================
+mode is err
+cell type I2
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.9042
+================inference done================
+================cell information================
+mode is err
+cell type I2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.882
+================inference done================
+================cell information================
+mode is err
+cell type I2
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.9063
+================inference done================
+================cell information================
+mode is err
+cell type I2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9054
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.9085
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.9044
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.9038
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.9036
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.903
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9036
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.7892
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.7728
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.774
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.4574
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.7707
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.7714
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.1188
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.101
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.1158
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.0753
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.1115
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.0639
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.4428
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.4532
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.4612
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.2556
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.463
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.4557
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8988
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.9
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.9016
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8558
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.9026
+================inference done================
+================cell information================
+mode is err
+cell type R2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9031
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8897
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.904
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.9045
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8851
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.9032
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9074
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.9015
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.9069
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.9064
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8765
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.9045
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9055
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.1
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.1
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.1002
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.0998
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.1001
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.1001
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.8951
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.8966
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.8964
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8752
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.8959
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.8975
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 10.0
+current score for data 10000 is 0.9006
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 15.0
+current score for data 10000 is 0.9025
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 128
+ADC precision 20.0
+current score for data 10000 is 0.9038
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 10.0
+current score for data 10000 is 0.8699
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 15.0
+current score for data 10000 is 0.9049
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 512
+ADC precision 20.0
+current score for data 10000 is 0.9048
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9005
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.5185
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9066
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.9039
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.5229
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.9077
+================inference done================
+================cell information================
+mode is err
+cell type F2
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.9021
+================inference done================
+================cell information================
+mode is cor
+cell type P2
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.5262
+================inference done================
+================cell information================
+mode is cor
+cell type F2
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.9098
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.7735
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.8152
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.9011
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.7708
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.8094
+================inference done================
+================cell information================
+mode is err
+cell type F4
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.7682
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.9024
+================inference done================
+================cell information================
+mode is cor
+cell type F4
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.8088
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.0977
+================inference done================
+================cell information================
+mode is cor
+cell type R2
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.9018
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.0994
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.1017
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.1014
+================inference done================
+================cell information================
+mode is err
+cell type M3
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.1017
+================inference done================
+================cell information================
+mode is cor
+cell type M3
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.0984
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 32
+ADC precision 10.0
+current score for data 10000 is 0.449
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 32
+ADC precision 15.0
+current score for data 10000 is 0.4534
+================inference done================
+================cell information================
+mode is err
+cell type P2
+subArray 32
+ADC precision 20.0
+current score for data 10000 is 0.4603
+================inference done================
